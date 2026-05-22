@@ -1,0 +1,28 @@
+ManifestFileVersion: 0
+CRC: 349851264
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 44bad24b8f4d42a3c6803e9a2c8e01fa
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 2d8df09e698f722ada1caa03d3413830
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 44bad24b8f4d42a3c6803e9a2c8e01fa
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/GameRes/CharacterImage/Character_01.png
+- Assets/GameRes/CharacterImage/Character_02.png
+- Assets/GameRes/CharacterImage/Character_06.PNG
+- Assets/GameRes/CharacterImage/Character_04_ProfilePicture.png
+- Assets/GameRes/CharacterImage/Character_03.png
+- Assets/GameRes/CharacterImage/Character_07.png
+- Assets/GameRes/CharacterImage/Character_05.png
+Dependencies: []

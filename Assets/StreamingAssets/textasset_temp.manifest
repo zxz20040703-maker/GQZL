@@ -1,0 +1,31 @@
+ManifestFileVersion: 0
+CRC: 1958629549
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 36009678691d567b860617a2598abf54
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 5ad585dd02dfb5016c0dad519eab8f49
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 36009678691d567b860617a2598abf54
+HashAppended: 0
+ClassTypes:
+- Class: 49
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/GameRes/Text/Character_06.csv
+- "Assets/GameRes/Text/\u6E38\u620F\u73A9\u6CD5\u6F14\u793A.csv"
+- Assets/GameRes/Text/Character_04.csv
+- "Assets/GameRes/Text/\u5F00\u573A\u5BF9\u8BDD.csv"
+- Assets/GameRes/Text/SystemConfig.txt
+- Assets/GameRes/Text/Character_06_CardRelatedDialogue.csv
+- Assets/GameRes/Text/Character_05_CardRelatedDialogue.csv
+- Assets/GameRes/Text/Character_07.csv
+- Assets/GameRes/Text/Character_04_CardRelatedDialogue.csv
+- Assets/GameRes/Text/Character_05.csv
+- Assets/GameRes/Text/Character_07_CardRelatedDialogue.csv
+- Assets/GameRes/Text/GameConfig.txt
+Dependencies: []

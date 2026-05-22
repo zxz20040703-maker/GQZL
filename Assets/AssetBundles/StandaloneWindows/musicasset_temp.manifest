@@ -1,0 +1,25 @@
+ManifestFileVersion: 0
+CRC: 1080344230
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: bd5ac0c79d605178da11e1af0f14d79c
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 9a2ca7bdbd1871f7131daf57de908e0c
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: bd5ac0c79d605178da11e1af0f14d79c
+HashAppended: 0
+ClassTypes:
+- Class: 83
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/GameRes/Music/N_Function_Cover_BGM.mp3
+- Assets/GameRes/Music/N_Function_EffectSounds_PlayCards.mp3
+- Assets/GameRes/Music/SP_Chara_V_RecallMusic.mp3
+- Assets/GameRes/Music/SP_Chara_RG_RecallMusic.mp3
+- Assets/GameRes/Music/FP_Scene_HealRoom_BGM.mp3
+- Assets/GameRes/Music/SP_Scene_HealRoom_BGM.mp3
+Dependencies: []

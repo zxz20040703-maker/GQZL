@@ -1,0 +1,7 @@
+{
+  "MaxCardInHand": 5,
+  "MaxCardInCardHeap": 50,
+  "MusicVolume": 0.5,
+  "SpeakerVolume": 0.7,
+  "TextShowSpeed" : 0.5
+}

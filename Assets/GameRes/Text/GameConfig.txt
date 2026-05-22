@@ -1,0 +1,49 @@
+{
+  "MaxCardInHand": 5,
+  "MaxCardInCardHeap": 50,
+  "MusicVolume": 0.5,
+  "SpeakerVolume": 0.7,
+  "TextShowSpeed": 0.5,
+  "CardConfigList": [
+    {
+      "CardID": "101",
+      "CardType": 1,
+      "CardDescribe": "心境轴+10",
+      "CardName": "幸福理论",
+      "deckCount": 3
+    },
+    {
+      "CardID": "102",
+      "CardType": 1,
+      "CardDescribe": "能量轴+10",
+      "CardName": "希望之花",
+      "deckCount": 3
+    },
+    {
+      "CardID": "103",
+      "CardType": 1,
+      "CardDescribe": "心境轴+5，能量轴+5",
+      "CardName": "十恋百花",
+      "deckCount": 2
+    },
+       {
+      "CardID": "104",
+      "CardType": 1,
+      "CardDescribe": "心境轴+15，能量轴-5",
+      "CardName": "空想玫瑰",
+      "deckCount": 2
+    },
+       {
+      "CardID": "105",
+      "CardType": 1,
+      "CardDescribe": "心境轴-5，能量轴+15",
+      "CardName": "赛博精神",
+      "deckCount": 2
+    }
+  ],
+  "AbNames": [
+    "textasset_temp",
+    "musicasset_temp",
+    "characterasset_temp"
+  ]
+}

@@ -1,0 +1,13 @@
+ManifestFileVersion: 0
+CRC: 2840079298
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: textasset_temp
+      Dependencies: {}
+    Info_1:
+      Name: musicasset_temp
+      Dependencies: {}
+    Info_2:
+      Name: characterasset_temp
+      Dependencies: {}
